@@ -268,7 +268,7 @@ function finish(){
   el('result').classList.remove('hidden');
   const total = state.list.length;
   const pct = Math.round(state.right / total * 100);
-  el('scorePct').textContent = arNum(pct) + '%';
+  el('scorePct').textContent = arNum(pct) + '٪';
   el('stRight').textContent = arNum(state.right);
   el('stWrong').textContent = arNum(total - state.right);
   el('stTotal').textContent = arNum(total);
